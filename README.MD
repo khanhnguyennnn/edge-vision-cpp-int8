@@ -30,7 +30,6 @@ Accuracy evaluated on `coco128` (`640×640`). Latency benchmarked in C++ (`Relea
 | Model Variant | Quantization Config | Size (MB) | mAP@0.5 | mAP@0.5:0.95 | Mean Latency | P95 / P99 Latency | Throughput |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
 | **FP32 Baseline** | Float32 | 10.24 | 0.6774 | 0.5083 | 36.24 ms | 43.68 / 60.04 ms | 27.59 FPS |
-| **INT8 Full** | Static QDQ (MinMax) | 2.98 | 0.0000 | 0.0000 | — | — | — |
 | **INT8 Mixed** | Static QDQ (MinMax, FP32 Head) | 4.30 | 0.6118 | 0.4378 | — | — | — |
 | **INT8 Mixed Opt** | Static QDQ (Per-Channel, Entropy, FP32 Head) | ~4.30 | **0.6534** | **0.4866** | **26.58 ms** | **38.49 / 51.05 ms** | **37.63 FPS** |
 
