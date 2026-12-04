@@ -1,0 +1,39 @@
+# Model weights & datasets
+models/
+datasets/
+*.pt
+*.pth
+*.onnx
+*.bin
+*.engine
+*.trt
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# C++ / CMake Build
+cpp_inference/build/
+build/
+*.o
+*.obj
+*.exe
+*.out
+*.dll
+*.so
+*.dylib
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
